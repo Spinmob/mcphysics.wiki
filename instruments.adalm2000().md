@@ -1,1 +1,1 @@
-s
+`mcphysics.instruments.adalm2000()` is a graphical user interface for the the [ADALM2000](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/adalm2000.html), in particular providing access to the analog inputs, analog outputs, and power supplies.

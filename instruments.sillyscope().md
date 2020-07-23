@@ -35,7 +35,7 @@ You can read more about how these objects work [here]((https://github.com/Spinmo
 
 ### Scripting
 
-All of the above (and more!) can also be achieved via a script or through the ipython console. For example, to select a device, connect, select channels, and aquire:
+All actions you can perform with the GUI can be easily scripted. For example, to select a device, connect, select channels, and aquire:
 
 ```Python
 s.settings['VISA/Device'] = 'Simulation'
@@ -53,4 +53,4 @@ s.A1.settings['Enabled'] = True
 s.A1.settings['Coarsen'] = 4
 ```
 
-To help you find a given control, all Tree Dictionaries will be called `settings`, all buttons begin with `button_`, all number boxes will start with `number_`, all combo boxes begin with `combo_` and all Databox Plotters begin with `plot_`. For example, if you want to find the autosave button on A1's plot, type `s.A1.plot.button_autosave`. You can then search for `set_` and `get_` functions to control its state, or `click()` to simulate a click.
+To help you find a given control using autocomplete, all Tree Dictionaries are named `settings`, all buttons begin with `button_`, all number boxes will start with `number_`, all combo boxes begin with `combo_` and all Databox Plotters begin with `plot_`. For example, if you want to find the autosave button on A1's plot, type `s.A1.plot.button_autosave`. You can then search for `set_` and `get_` functions to control its state, or `click()` to simulate a click.

@@ -26,5 +26,5 @@ On each plot, you will notice a horizontal cursor to set the trigger level for e
 
 ### Scripting
 
-For scripting, you will find a similar structure to `sillyscope` under `a.tab_ai`, complete with `settings`, `button_acquire`, `plot_raw`, `A1`, etc.
+For scripting, you will find a similar structure to [Sillyscope](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()) under `a.tab_ai`, complete with `settings`, `button_acquire`, `plot_raw`, `A1`, etc. Other objects are nested under `a.tab_ao` (analog out), `a.tab_li` (lock-in), and `tab_power`. All objects follow a similar naming convention to those of `sillyscope`.
 

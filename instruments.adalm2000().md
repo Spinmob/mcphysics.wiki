@@ -56,8 +56,14 @@ Finally, there are settings to control a frequency sweep. Clicking "Sweep" will 
 Note you can pop the tabs out with the "x" buttons to watch these processes in parallel. Closing the popped out tabs will place them back in the original position.
 
 
+### Power Supplies
 
-### 
+This tab provides control over the power supply outputs, allowing you to set the voltages and enable them individually.
+
+![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/adalm2000-power.png)
+
+The plot shows the history of the internally measured values.
+
 
 
 ### Scripting

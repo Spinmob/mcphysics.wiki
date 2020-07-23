@@ -49,9 +49,15 @@ On the left, there are controls for performing a synchronized analog output (AO)
  2. Chooses the appropriate analog input parameters to capture an integer number of cycles close to (but exceeding) the value in "Input/Measure" (similar to a lock-in time constant) plus that of "Input/Settle" (how long to let the system settle after adjusting the output waveform). The input buffer will not exceed "Input/Max_Buffer", however.
  3. Enables demodulation, clicks "Acquire" on the AI tab, then disables demodulation.
 
+If you find your input buffer maxed out, consider the possibility that (a) you are not collecting as much data as you hoped to and (b) your data set is not an integer number of wavelengths long.
+
 Finally, there are settings to control a frequency sweep. Clicking "Sweep" will start this process, which loops over the specified frequency range, performing the above process at each frequency.
 
 Note you can pop the tabs out with the "x" buttons to watch these processes in parallel. Closing the popped out tabs will place them back in the original position.
+
+
+
+### 
 
 
 ### Scripting

@@ -68,5 +68,5 @@ The plot shows the history of the internally measured values.
 
 ### Scripting
 
-For scripting, you will find a similar structure to [Sillyscope](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()) under `a.tab_ai`, complete with `settings`, `button_acquire`, `plot_raw`, `A1`, etc. Other objects are nested under `a.tab_ao` (analog out), `a.tab_li` (lock-in), and `a.tab_power` (power supplies). All objects follow a similar naming convention to those of `sillyscope`.
+For scripting, you will find a similar structure to [Sillyscope](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()) under `a.tab_ai`, complete with `settings`, `button_acquire`, `plot_raw`, `A1`, etc. Other objects are nested under `a.tab_ao` (analog out), `a.tab_li` (lock-in), and `a.tab_power` (power supplies). All objects follow a similar naming convention to those of `sillyscope`. See [this section](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()#scripting) for examples.
 

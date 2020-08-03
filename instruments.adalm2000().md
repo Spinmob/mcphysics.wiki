@@ -41,7 +41,45 @@ The "Lock-In" tab provides demodulation and output control to simulate some of t
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/adalm2000-li.png)
 
-First, if "Enable Demodulation" is checked, every data set coming from the "Analog In" tab will be demodulated at the shown frequency, producing an "X" and "Y" quadrature (a single number for each data set) by taking the (integral) inner product with cosine and sine, respectively. Note there is no guarantee that the data set contains an integer number of wavelengths, so be careful interpreting such a "manual" demodulation.
+First, if "Enable Demodulation" is checked, every data set coming from the "Analog In" tab will be demodulated at the shown frequency, producing an "X" and "Y" quadrature (a single number for each data set) by taking the (integral) inner product with cosine and sine, respectively. Specifically, the quadratures are defined as
+
+![X]
+
+and
+
+![Y]
+
+where ![Vn] is the ![nth] voltage in the data set, ![f] is the supplied frequency, and ![tn] is the time of the ![nth] data point. The denominator normalizes the result so that if 
+
+![Vns]
+
+then
+
+![X0]
+
+If you ensure that the data contains an integer number of periods at ![f], you will find that a signal of the form
+
+![Vnc] 
+
+then
+
+![Xg]
+
+![Yg]
+
+[X]:   http://chart.apis.google.com/chart?cht=tx&chl=X=\frac{\sum_{n}V_{n}\cos(2\pi%20ft_{n})}{\sum_{n}\cos^{2}(2\pi%20ft_{n})}
+[Y]:   http://chart.apis.google.com/chart?cht=tx&chl=Y=\frac{\sum_{n}V_{n}\sin(2\pi%20ft_{n})}{\sum_{n}\sin^{2}(2\pi%20ft_{n})}
+[Vn]:  http://chart.apis.google.com/chart?cht=tx&chl=V_n
+[nth]: http://chart.apis.google.com/chart?cht=tx&chl=n^{th}
+[f]:   http://chart.apis.google.com/chart?cht=tx&chl=f
+[tn]:  http://chart.apis.google.com/chart?cht=tx&chl=t_n
+[Vns]: http://chart.apis.google.com/chart?cht=tx&chl=V_n=\cos(2\pi%20ft_n)
+[X0]:  http://chart.apis.google.com/chart?cht=tx&chl=X=1.
+[Vnc]: http://chart.apis.google.com/chart?cht=tx&chl=V_n=V_0\cos(2\pi%20ft_n+\phi_0)=V_0\cos(\phi_0)\cos(ft_n)-V_0\sin(\phi_0)\sin(ft_n)
+[Xg]:  http://chart.apis.google.com/chart?cht=tx&chl=X=V_0\cos\phi_0
+[Yg]:  http://chart.apis.google.com/chart?cht=tx&chl=Y=V_0\sin\phi_0.
+
+Note there is no guarantee that the data set contains an integer number of wavelengths, so be careful interpreting such a "manual" demodulation.
 
 On the left, there are controls for performing a synchronized analog output (AO) and analog input (AI). One AO channel is assigned to driving a system with a sinusoid, and the other AO channel provides a synchronized rising-edge trigger pulse. Clicking "Go" will adjust the settings in the other tabs to perform this drive and demodulation process. Specifically it: 
 

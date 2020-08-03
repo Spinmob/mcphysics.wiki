@@ -41,17 +41,19 @@ The "Lock-In" tab provides demodulation and output control to simulate some of t
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/adalm2000-li.png)
 
-First, if "Enable Demodulation" is checked, every data set coming from the "Analog In" tab will be demodulated at the shown frequency, producing an "X" and "Y" quadrature (a single number for each data set) from overlapping with cosine and sine, respectively. Note there is no guarantee that the data set contains an integer number of wavelengths, so be careful interpreting such a "manual" demodulation.
+First, if "Enable Demodulation" is checked, every data set coming from the "Analog In" tab will be demodulated at the shown frequency, producing an "X" and "Y" quadrature (a single number for each data set) by taking the (integral) inner product with cosine and sine, respectively. Note there is no guarantee that the data set contains an integer number of wavelengths, so be careful interpreting such a "manual" demodulation.
 
-On the left, there are controls for performing a synchronized analog output (AO) and analog input (AI), with one AO channel assigned to driving a system with a sinusoid, and the other AO channel providing a synchronized rising-edge trigger pulse. Clicking "Go" will adjust the settings in the other tabs to perform this drive and demodulation process. Specifically it: 
+On the left, there are controls for performing a synchronized analog output (AO) and analog input (AI). One AO channel is assigned to driving a system with a sinusoid, and the other AO channel provides a synchronized rising-edge trigger pulse. Clicking "Go" will adjust the settings in the other tabs to perform this drive and demodulation process. Specifically it: 
 
- 1. Chooses the closest frequency to that shown in the number box that is achievable using an AO buffer size between "Output/Min_Buffer" and "Output/Max_Buffer" The number of samples used to generate this frequency is indicated with the "AO Buffer" label above.
- 2. Chooses the appropriate analog input parameters to capture an integer number of cycles close to (but exceeding) the value in "Input/Measure" (similar to a lock-in time constant) plus that of "Input/Settle" (how long to let the system settle after adjusting the output waveform). The input buffer will not exceed "Input/Max_Buffer", however.
+ 1. Chooses the closest frequency to that shown in the number box that is achievable (without a glitch) using an AO buffer size between "Output/Min_Buffer" and "Output/Max_Buffer". The number of samples used to generate this frequency will be indicated with the "AO Buffer" label above.
+ 2. Chooses the appropriate AI parameters to capture an integer number of cycles close to (but exceeding) the value in "Input/Measure" (similar to a lock-in time constant), plus "Input/Settle" (how long to let the system reach steady state after adjusting the output). The input buffer will not exceed "Input/Max_Buffer", however.
  3. Enables demodulation, clicks "Acquire" on the AI tab, then disables demodulation.
 
-If you find your input buffer maxed out, consider the possibility that (a) you are not collecting as much data as you hoped to and (b) your data set is not an integer number of wavelengths long.
+Stated briefly, it collects one demodulated data point.
 
-Finally, there are settings to control a frequency sweep. Clicking "Sweep" will start this process, which loops over the specified frequency range, performing the above process at each frequency.
+If you find your input buffer maxed out, you should worry that (a) you are not collecting as much data as you hoped to and (b) your data set is not an integer number of wavelengths long. You can troubleshoot by looking at the time-domain data in the "Analog In" tab.
+
+Finally, under the "Sweep" heading, there are settings for making many of these measurements while stepping the frequency over a specified range. Clicking "Sweep" will start this process.
 
 Note you can pop the tabs out with the "x" buttons to watch these processes in parallel. Closing the popped out tabs will place them back in the original position.
 

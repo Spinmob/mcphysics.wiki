@@ -39,7 +39,7 @@ Note one of the waveform options is "Custom". Selecting this will not change the
 
 The "Lock-In" tab provides demodulation and output control to simulate some of the functionality of a lock-in detector:
 
-![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/adalm2000-ao.png)
+![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/adalm2000-li.png)
 
 First, if "Enable Demodulation" is checked, every data set coming from the "Analog In" tab will be demodulated at the shown frequency, producing an "X" and "Y" quadrature (a single number for each data set) from overlapping with cosine and sine, respectively. Note there is no guarantee that the data set contains an integer number of wavelengths, so be careful interpreting such a "manual" demodulation.
 

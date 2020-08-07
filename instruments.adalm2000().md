@@ -23,6 +23,7 @@ The "Analog In" ("AI") tab behaves almost identically to the [Sillyscope](https:
 
 On each plot, you will notice a horizontal cursor to set the trigger level for each channel, and a vertical cursor to set the trigger delay. The trigger event will always define time _t_=0. The trigger delay can be as large as you want in the positive direction, but the onboard memory imposes an 8192-sample upper bound on the size of a negative delay. If you're not sure where to put the trigger level, set the triggering channel to "Immediate" as indicated. You can also choose "Analog" conditions (e.g. "Rising" edge), "External" conditions (using the "TI" port), "Digital" conditions, or some combination of these. Most people I know stick to "Analog" and either "Rising" or "Falling".
 
+Finally, notice that all the plotters are [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) objects, meaning you can perform analysis on the fly and automatically save incoming data (red box above). Similar to [mcphysics.instruments.sillyscope()](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()), the other tabs A1-B3 provide two additional analysis chains.
 
 ### Analog Out
 

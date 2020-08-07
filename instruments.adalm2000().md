@@ -33,7 +33,7 @@ The "Analog Output" tab includes controls for designing and sending waveforms to
 
 The parameters controlling the waveforms for both channels reside on the left. As you adjust these, the waveforms in the "AO Waveform Designer" tab will update. To actually send the waveform to the output buffer, click the "Send" button. To always automatically send the waveform, check the "Auto" box. To stop (and zero) the output, click "Stop".
 
-Note one of the waveform options is "Custom". Selecting this will not change the existing waveform, but in this mode, you can directly write an arbitrary waveform to the [Databox Plotter](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) `a.tab_ao.plot_design`, by supplying your own matched-length arrays to columns 't1' and 'V1' and / or 't2' and 'V2'.
+Note one of the waveform options is "Custom". Selecting this will not change the existing waveform, but in this mode, you can directly write an arbitrary waveform to the [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) object `a.tab_ao.plot_design`, by supplying your own matched-length arrays to columns 't1' and 'V1' and / or 't2' and 'V2'.
 
 
 ### Lock-In

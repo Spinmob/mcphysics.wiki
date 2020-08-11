@@ -15,7 +15,7 @@ Along the top you can choose the appropriate COM port (or 'Simulation' to test t
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/auber_syl53x2p-streaming.png)
 
-You're then free to change the setpoint and watch the device respond, save/load the data, or change the way the [Databox Plotter shows the data](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#on-the-fly-analysis). Note that every time it queries the instrument for the temperature, it also queries the setpoint and power, then updates the setpoint value in the number box.
+You're then free to change the setpoint and watch the device respond, save / load the shown data, or [change how the Databox Plotter shows the data](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#on-the-fly-analysis). Note that every time it queries the instrument for the temperature, it also queries the setpoint and power, then updates the setpoint value in the number box.
 
-It is often a very good idea to dump the data to a file. To do so, push the `Dump Data` button; this will pop up a dialog asking you for an output file path, then write all the currently stored data (plus some header information, including whatever is in the "Note" box), and then start appending to that file at each step.
+It is usually a very good idea to dump the data to a log file. To do so, push the `Dump Data` button; this will pop up a dialog asking you for an output file path, then write all the currently stored data (plus some header information, including whatever is in the "Note" box), and then start appending to that file at each step. The output format of the dump file is comma delimited (csv).
 

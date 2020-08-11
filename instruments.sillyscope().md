@@ -1,6 +1,6 @@
 ### Getting Started
 
-`mcphysics.instruments.sillyscope()` provides a graphical user interface for the sillyscopes commonly found in our student (and research) labs, including (but not necessarily limited to) Rigol B, D, E, and Z series, as well as many Tektronix models. To create a sillyscope instance,
+`mcphysics.instruments.sillyscope()` provides a scriptable graphical user interface for the sillyscopes commonly found in our student (and research) labs, including (but not necessarily limited to) Rigol B, D, E, and Z series, as well as many Tektronix models. To create a sillyscope instance,
 
 ```Python
 import mcphysics

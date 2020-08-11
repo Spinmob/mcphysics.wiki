@@ -7,7 +7,7 @@ import mcphysics
 s = mcphysics.instruments.auber_syl53x2p()
 ```
 
-This should create a window that looks something like this:
+This should pop up a window that looks something like this:
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/auber_syl53x2p.png)
 

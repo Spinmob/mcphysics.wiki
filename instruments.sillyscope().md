@@ -7,7 +7,7 @@ import mcphysics
 s = mcphysics.instruments.sillyscope()
 ```
 
-This should create a window that looks something like this:
+This should pop up a window that looks something like this:
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/sillyscope.png)
 

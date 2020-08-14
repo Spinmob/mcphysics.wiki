@@ -4,7 +4,7 @@
 
 ```Python
 import mcphysics
-s = mcphysics.instruments.auber_syl53x2p()
+my_auber = mcphysics.instruments.auber_syl53x2p()
 ```
 
 This should pop up a window that looks something like this:

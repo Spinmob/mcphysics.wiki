@@ -1,6 +1,6 @@
 ### Getting Started
 
-`mcphysics.instruments.sillyscope()` provides a scriptable graphical user interface for the sillyscopes commonly found in our student (and research) labs, including (but not necessarily limited to) Rigol B, D, E, and Z series, as well as many Tektronix models. To create a sillyscope instance,
+`mcphysics.instruments.sillyscope` provides a scriptable graphical user interface for the sillyscopes commonly found in our student (and research) labs, including (but not necessarily limited to) Rigol B, D, E, and Z series, as well as many Tektronix models. To create a sillyscope instance,
 
 ```Python
 import mcphysics
@@ -17,7 +17,7 @@ If you have a VISA driver + pyvisa installed (see [Installation](https://github.
 
 You can change how the program acquires data using the [Tree Dictionary](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#tree-dictionaries) `s.settings` on the left. To learn more about a given setting, select it and hover the mouse over it until a tip pops up.
 
-Finally, `sillyscope()` by default comes with two chains of three `Databox Processors`, starting with `A1` and `B1`. Every time new data is acquired, it is sent to `A1` and `B1`. If any of these processors have the "Enabled" box checked, the selected processes will be performed in order. For example, if you wish to measure the power spectral densities (pay attention to the [Windowing Function](https://en.wikipedia.org/wiki/Window_function)!):
+Finally, `sillyscope` by default comes with two chains of three `Databox Processors`, starting with `A1` and `B1`. Every time new data is acquired, it is sent to `A1` and `B1`. If any of these processors have the "Enabled" box checked, the selected processes will be performed in order. For example, if you wish to measure the power spectral densities (pay attention to the [Windowing Function](https://en.wikipedia.org/wiki/Window_function)!):
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/sillyscope-analysis.png)
 

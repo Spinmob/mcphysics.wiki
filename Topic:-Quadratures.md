@@ -1,4 +1,4 @@
-### Quadratures
+### About Quadratures
 
 Several device interfaces are equipped with an interface for estimating the "X and Y quadratures" of incoming time-domain data, which we define as
 
@@ -32,6 +32,9 @@ allowing you to estimate the magnitude and phase of a single frequency component
 [Xg]:  http://chart.apis.google.com/chart?cht=tx&chl=X=V_0\cos\phi_0
 [Yg]:  http://chart.apis.google.com/chart?cht=tx&chl=Y=-V_0\sin\phi_0.
 
+
+### The Graphical Interface
+
 The interface for estimating quadratures looks similar to this:
 
 ![quadratures.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/quadratures.png)
@@ -62,4 +65,16 @@ Finally, the "Sweep" button allows you to measure quadratures at different frequ
  4. Sets the output frequencies to the next value and returns to step 2.
 
 On some interfaces, steps 2-3 can be performed with a "Go" button. As usual, you can find out more about each control by hovering your mouse.
+
+### Scripting
+
+`quadratures` follows the same naming conventions as the rest of our software, with a minimally cluttered name space that can be navigated with code completion. Here are some examples:
+
+ * `quadratures.plot_raw` is the raw [Databox Plotter](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter).
+ * `quadratures.plot_quadratures` is the quadratures [Databox Plotter](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter).
+ * `quadratures.checkbox_auto` and `quadratures.checkbox_truncate` are the check boxes mentioned above.
+ * `quadratures.button_sweep` is the "Sweep" button.
+ * `quadratures.settings` is the [Tree Dictionary](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#tree-dictionaries) on the left.
+ * etc...
+
 

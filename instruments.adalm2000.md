@@ -13,8 +13,6 @@ This should pop up a window:
 
 If everything is installed correctly, all present ADALM2000's will appear in the upper left combo box (along with a "simulation" mode for testing the software without a device). Select one an click "Connect". If it is working properly, the device's serial number will appear next to the "Connect" button, and the tabs below will be enabled.
 
-
-
 ### Analog In
 
 The "Analog In" ("AI") tab behaves almost identically to the [Sillyscope](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()) (read that section for more information), except that it has different settings on the left, similarly documented via tool tips. As with `sillyscope`, pressing "Acquire" should collect, plot, and process a data set, as shown below.
@@ -23,7 +21,7 @@ The "Analog In" ("AI") tab behaves almost identically to the [Sillyscope](https:
 
 On each plot, you will notice a horizontal cursor to set the trigger level for each channel, and a vertical cursor to set the trigger delay. The trigger event will always define time _t_=0. The trigger delay can be as large as you want in the positive direction, but the onboard memory imposes an 8192-sample upper bound on the size of a negative delay. If you're not sure where to put the trigger level, set the triggering channel to "Immediate" as indicated. You can also choose "Analog" conditions (e.g. "Rising" edge), "External" conditions (using the "TI" port), "Digital" conditions, or some combination of these. Most people I know stick to "Analog" and either "Rising" or "Falling".
 
-Finally, notice that all the plotters are [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) objects, meaning you can perform analysis on the fly and automatically save incoming data (red box above). Similar to [mcphysics.instruments.sillyscope()](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()), the other tabs A1-B3 provide two additional analysis chains.
+Finally, notice that all the plotters are [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) objects, meaning you can perform analysis on the fly and automatically save incoming data (red box). Similar to [mcphysics.instruments.sillyscope()](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()), the data is contained and processed in a [data_processor](https://github.com/Spinmob/mcphysics/wiki/Topic:-Data-Processor) object, with the other tabs A1-B3 providing two additional analysis chains.
 
 ### Analog Out
 

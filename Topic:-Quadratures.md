@@ -59,5 +59,7 @@ Finally, the "Sweep" button allows you to measure quadratures at different frequ
 
  3. Collects an integer number of periods exceeding "Input/Collect" (provided the number of samples does not exceed "Input/Max_Samples"), and calculates the quadratures. This step is repeated as shown in "Input/Iterations".
 
- 4. Sets the output frequencies to the next value and heads back to step 2.
+ 4. Sets the output frequencies to the next value and returns to step 2.
+
+On some interfaces, steps 2-3 can be performed with a "Go" button. As usual, you can find out more about each control by hovering your mouse.
 

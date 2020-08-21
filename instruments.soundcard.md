@@ -21,6 +21,6 @@ The following tabs are included in `soundcard()`:
     * `sc.tab_in.settings`: input settings and trigger options on the left
     * `sc.data_processor`: a [data_processor](https://github.com/Spinmob/mcphysics/wiki/Topic:-Data-Processor) (`sc.data_processor`) object for manipulating incoming data on the right.
 
- * "Output" (`sc.tab_out`): Just a [waveform designer](https://github.com/Spinmob/mcphysics/wiki/Topic:-Waveform-Designer) (`sc.waveform_designer`)
+ * "Output" (`sc.tab_out`): [Waveform Designer](https://github.com/Spinmob/mcphysics/wiki/Topic:-Waveform-Designer) (`sc.waveform_designer`) object for creating output waveforms.
 
- * "Quadratures" (`sc.tab_quad`): Just a [quadratures](https://github.com/Spinmob/mcphysics/wiki/Topic:-Quadratures) object (`sc.quadratures`) for measuring quadratures and performing frequency sweeps.
+ * "Quadratures" (`sc.tab_quad`): [Quadratures](https://github.com/Spinmob/mcphysics/wiki/Topic:-Quadratures) object (`sc.quadratures`) for measuring quadratures and performing frequency sweeps.

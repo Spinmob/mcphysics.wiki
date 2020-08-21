@@ -2,7 +2,7 @@
 
 Interfaces to instruments capable of generating a waveform have the same interface:
 
-![waveform_generator.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/waveform_generator.png)
+![waveform_designer.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/waveform_designer.png)
 
 Basically, adjusting the settings on the left will control the waveform in the plot on the right, and the host program is responsible for controlling how and when this is sent to the hardware outputs. Some settings require a bit of explanation, however!
 

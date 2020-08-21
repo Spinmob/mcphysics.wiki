@@ -21,18 +21,17 @@ The "Analog In" ("AI") tab behaves almost identically to the [Sillyscope](https:
 
 On each plot, you will notice a horizontal cursor to set the trigger level for each channel, and a vertical cursor to set the trigger delay. The trigger event will always define time _t_=0. The trigger delay can be as large as you want in the positive direction, but the onboard memory imposes an 8192-sample upper bound on the size of a negative delay. If you're not sure where to put the trigger level, set the triggering channel to "Immediate" as indicated. You can also choose "Analog" conditions (e.g. "Rising" edge), "External" conditions (using the "TI" port), "Digital" conditions, or some combination of these. Most people I know stick to "Analog" and either "Rising" or "Falling".
 
-Finally, notice that all the plotters are [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) objects, meaning you can perform analysis on the fly and automatically save incoming data (red box). Similar to [mcphysics.instruments.sillyscope()](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()), the data is contained and processed in a [data_processor](https://github.com/Spinmob/mcphysics/wiki/Topic:-Data-Processor) object, with the other tabs A1-B3 providing two additional analysis chains.
+Finally, notice that all the plotters are [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) objects, meaning you can perform analysis on the fly and automatically save incoming data (red box). Similar to [mcphysics.instruments.sillyscope()](https://github.com/Spinmob/mcphysics/wiki/instruments.sillyscope()), the data is contained and processed in a [Data Processor](https://github.com/Spinmob/mcphysics/wiki/Topic:-Data-Processor) object, with the other tabs A1-B3 providing two additional analysis chains.
 
 ### Analog Out
 
-The "Analog Output" tab includes controls for designing and sending waveforms to the ADALM2000:
+The "Analog Output" tab includes a [Waveform Designer](https://github.com/Spinmob/mcphysics/wiki/Topic:-Waveform-Designer) object with some minor additions:
 
 ![](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/adalm2000-ao.png)
 
-The parameters controlling the waveforms for both channels reside on the left. As you adjust these, the waveforms in the "AO Waveform Designer" tab will update. To actually send the waveform to the output buffer, click the "Send" button. To always automatically send the waveform, check the "Auto" box. To stop (and zero) the output, click "Stop".
+First, to actually send the designed waveform to the outputs, push the "Send" button, and to stop the output, push "Stop". If "Auto" is checked, then changes you make to the waveform settings are automatically pushed to the output. The "Last Sent" tab shows the waveform that was last pushed to the output.
 
-Note one of the waveform options is "Custom". Selecting this will not change the existing waveform, but in this mode, you can directly write an arbitrary waveform to the [DataboxPlot](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) object `a.tab_ao.plot_design`, by supplying your own matched-length arrays to columns 't1' and 'V1' and / or 't2' and 'V2'.
-
+Note the ADALM2000 requires output buffer lengths to be integer multiples of 4.
 
 ### Lock-In
 

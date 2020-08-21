@@ -1,6 +1,6 @@
 ### Getting Started
 
-`mcphysics.instruments.auber_syl53x2p()` provides a scriptable graphical user interface for the Auber SYL-53X2P. To create an instance,
+`mcphysics.instruments.auber_syl53x2p` provides a scriptable graphical user interface for the Auber SYL-53X2P. To create an instance,
 
 ```Python
 import mcphysics

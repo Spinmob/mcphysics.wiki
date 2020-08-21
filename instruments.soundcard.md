@@ -7,7 +7,7 @@ import mcphysics
 sc = mcphysics.instruments.soundcard()
 ```
 
-This should pop up a window that looks something like this:
+This should pop up a window that looks something like this (with `spinmob.settings['dark_theme_qt']=True`):
 
 ![soundcard.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/soundcard.png)
 

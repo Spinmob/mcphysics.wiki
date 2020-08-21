@@ -1,6 +1,6 @@
 ### Getting Started
 
-`mcphysics.instruments.soundcard()` provides a scriptable graphical user interface for any soundcards connected to your system. To create an instance,
+`mcphysics.instruments.soundcard` provides a scriptable graphical user interface for any soundcards connected to your system. To create an instance,
 
 ```Python
 import mcphysics
@@ -13,7 +13,7 @@ This should pop up a window that looks something like this:
 
 Along the top you will can choose the input and output devices and sampling rates. These lists are populated from the operating system, and not all combinations are allowed, so pay attention to the console output for errors. Once you find the right devices, you can press "Record" to collect data ("Input" tab), "Play" to send a waveform to the output ("Output" tab), and "Record+Play" to do both simultaneously. 
 
-### Tabs
+Beyond this, the workflow is nearly identical to that of [adalm2000](https://github.com/Spinmob/mcphysics/wiki/instruments.adalm2000), except that this system is streaming, so it's possible to collect multiple data sets without missing a single data point; this can be done with the trigger mode in "Continuous" or triggered with "Stay Triggered" checked. If incoming data is missed, "Overflow" will check, and if the output buffer has a glitch, "Underflow" will check.
 
 The following tabs are included in `soundcard()`:
 

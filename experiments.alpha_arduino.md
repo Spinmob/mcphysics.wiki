@@ -8,3 +8,5 @@ a = mcphysics.experiments.alpha_arduino()
 ```
 
 This should pop up a window that looks something like this:
+
+![alpha_arduino.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/alpha_arduino.png)

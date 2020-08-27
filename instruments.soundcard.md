@@ -24,3 +24,26 @@ The following tabs are included in `soundcard()`:
  * "Output" (`sc.tab_out`): [Waveform Designer](https://github.com/Spinmob/mcphysics/wiki/Topic:-Waveform-Designer) (`sc.waveform_designer`) object for creating output waveforms.
 
  * "Quadratures" (`sc.tab_quad`): [Quadratures](https://github.com/Spinmob/mcphysics/wiki/Topic:-Quadratures) object (`sc.quadratures`) for measuring quadratures and performing frequency sweeps.
+
+### Scripting
+
+All actions that you can manually perform can be scripted. For example, to press the "Play" button:
+
+```Python
+sc.button_play.set_checked(True) # Shorthand: sc.button_play(True)
+```
+
+To get the state of the record button:
+
+```Python
+sc.button_record.is_checked() # Shorthand: sc.button_record()
+```
+
+To set the number of iterations to 20 and trigger level to 0.1:
+
+```Python
+sc.tab_in.settings['Iterations'] = 20
+sc.tab_in.settings['Trigger/Level'] = 0.1
+```
+
+You should be able to find every control using code completion, and to aid in these efforts, we have put objects contained within the input tab under `sc.tab_in`, within the output tab under `sc.tab_out`, and within the quadratures tab under `sc.tab_quad`. All number boxes start with `number_`, all buttons start with `button_`, and (Tree Dictionaries)[https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#tree-dictionaries] are called `settings`.

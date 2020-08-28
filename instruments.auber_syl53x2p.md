@@ -34,4 +34,4 @@ or to get the shown measured temperature:
 a.number_temperature.get_value() # Shorthand: a.number_temperature()
 ```
 
-The plot is a (https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) stored in `a.plot`. You should be able to find the other controls using code completion (e.g., from the IPython console), and to help navigate, we always start number boxes with `number_`, buttons with `button_`, plots with `plot_` and so on.
+The plot is a [Databox Plotter](https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#databox-plotter) stored in `a.plot`. You should be able to find the other controls using code completion (e.g., from the IPython console), and to help navigate, we always start number boxes with `number_`, buttons with `button_`, plots with `plot_` and so on.

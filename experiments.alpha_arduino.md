@@ -45,4 +45,4 @@ To open the vacuum valve:
 a.button_pump_valve.set_checked(True) # Shorthand: a.button_pump_valve(True)
 ```
 
-The conversion settings reside in the (Tree Dictionary)[https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#tree-dictionaries] `a.conversion`. You should be able to find every control using code completion, and to help navigate, all number boxes start with `number_`, all buttons start with `button_`, and so on.
+The conversion settings reside in the (Tree Dictionary)[https://github.com/Spinmob/spinmob/wiki/6.-Easy-GUI-Generator-(egg)#tree-dictionaries] `a.settings`. You should be able to find every control using code completion, and to help navigate, all number boxes start with `number_`, all buttons start with `button_`, and so on.

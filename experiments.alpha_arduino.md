@@ -13,7 +13,7 @@ This should pop up a window that looks something like this:
 
 If the Arduino is connected to the computer, it should appear in the "Port" combo box. We have configured them to communicate over this port with a baud rate of 9600. Make sure this matches and click "Connect". The lower part of the window will enable, and it will start streaming the state of the valves, pressure gauges, and bias:
 
-![alpha_arduino_connected.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/alpha_arduino_connected.png)
+![alpha_arduino-connected.png](https://raw.githubusercontent.com/Spinmob/mcphysics/master/screenshots/alpha_arduino-connected.png)
 
 There are two tabs. First, a "Meaningful Values" tab showing nominal measured and set values of the bias, pressure sensors, and valves. These are converted from the raw voltages measured by the Arduino using the settings list on the left of the window. You can learn about each of these by hovering your mouse over them, but here are a few important features:
 

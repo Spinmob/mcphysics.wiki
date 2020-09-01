@@ -1,10 +1,10 @@
 ### Getting Started
 
-`mcphysics.experiments.alpha_arduino` provides a scriptable graphical user interface for the specific Arduinos connected to the alpha decay experiments. To create an instance:
+`mcphysics.experiments.alpha.arduino` provides a scriptable graphical user interface for the Arduinos connected to the alpha decay experiments. To create an instance:
 
 ```Python
 import mcphysics
-a = mcphysics.experiments.alpha_arduino()
+a = mcphysics.experiments.alpha.arduino()
 ```
 
 This should pop up a window that looks something like this:

@@ -4,7 +4,7 @@
 
 ```Python
 import mcphysics
-mcphysics.experiments.drum.list_available_com_ports()
+mcphysics.experiments.drum.list_com_ports()
 ```
 
 This will list them all, and you can pick the arduino in charge of moving the motors (e.g. "COM5" or something), then create an instance of the motors_api with

@@ -26,4 +26,5 @@ NEW TOPIC: Structure in residuals
 * Add 0.01*sin(x) to "reality", and do a few individual runs. Can you identify an issue from this? 
 * Run a bunch and look at histograms with theory. Is there an issue?
 * Make it 0.02*sin(x). Same questions. sin(x). Same.
-* Boost assumed_ey to 0.7. Is this a good fit? But Chi^2 is close to 1? Train tracks?
+* Boost assumed_ey to 0.7. Is this a good fit? But Chi^2 is close to 1? Do point-to-point fluctuations equal the error bar? Train tracks.
+* Kill oscillations and drop assumed_ey to 0.01. This is what "random but underestimated" looks like.

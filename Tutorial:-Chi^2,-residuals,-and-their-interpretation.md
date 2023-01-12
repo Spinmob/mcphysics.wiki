@@ -1,4 +1,13 @@
-Under construction.
+# Under construction
+
+# Overview
+
+The following is an empirical / intuitive guide to understanding least $\chi^2$ fitting. It is not meant to replace rigorous math derivations found in textbooks, rather it is meant to provide a playground for visually exploring the meaning of an error bar, how statistical fluctuations in acquired data points lead to statistical fluctuations in fit parameters, and how fit parameters become correlated. We also discuss Studentized (normalized) residuals and the meaning of $\chi^2$.
+
+
+
+
+
 
 BASICS
 * Acquire fake data and fit. Explain "Studentized" residuals. Structure?

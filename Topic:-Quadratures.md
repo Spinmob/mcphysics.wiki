@@ -2,13 +2,13 @@
 
 Several device interfaces are equipped with an interface for estimating the "X and Y quadratures" of incoming time-domain data, which we define as
 
-![X]
+$X=\frac{\sum_{n}V_{n}\cos(2\pi ft_{n})}{\sum_{n}\cos^{2}(2\pi ft_{n})}$
 
 and
 
-![Y]
+$Y=\frac{\sum_{n}V_{n}\sin(2\pi ft_{n})}{\sum_{n}\sin^{2}(2\pi ft_{n})}$
 
-where ![Vn] is the ![nth] data point, ![f] is the supplied frequency, and ![tn] is the time of the ![nth] data point. The factor in the denominator ensures that a signal of the form 
+where $V_n$ is the $n^\text{th}$ data point, $f$ is the supplied frequency, and $t_n$ is the time of the $n^\text{th}$ data point. The factor in the denominator ensures that a signal of the form 
 
 ![Vg] 
 
@@ -22,8 +22,7 @@ and
 
 allowing you to estimate the magnitude and phase of a single frequency component.  
 
-[X]:   http://chart.apis.google.com/chart?cht=tx&chl=X=\frac{\sum_{n}V_{n}\cos(2\pi%20ft_{n})}{\sum_{n}\cos^{2}(2\pi%20ft_{n})}
-[Y]:   http://chart.apis.google.com/chart?cht=tx&chl=Y=\frac{\sum_{n}V_{n}\sin(2\pi%20ft_{n})}{\sum_{n}\sin^{2}(2\pi%20ft_{n})}
+[Y]:   http://chart.apis.google.com/chart?cht=tx&chl=
 [Vn]:  http://chart.apis.google.com/chart?cht=tx&chl=V_n
 [nth]: http://chart.apis.google.com/chart?cht=tx&chl=n^{th}
 [f]:   http://chart.apis.google.com/chart?cht=tx&chl=f

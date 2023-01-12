@@ -1,8 +1,18 @@
-# Under construction
-
 # Overview
 
-The following is an empirical / intuitive guide to understanding least $\chi^2$ fitting. It is not meant to replace rigorous math derivations found in textbooks, rather it is meant to provide a playground for visually exploring the meaning of an error bar, how statistical fluctuations in acquired data points lead to statistical fluctuations in fit parameters, and how fit parameters become correlated. We also discuss Studentized (normalized) residuals and the meaning of $\chi^2$.
+The following is a practical and empirical guide to least $\chi^2$ fitting. It is not meant to replace rigorous math derivations found in textbooks, rather it is meant to provide a playground for visually exploring 
+
+ * the meaning of an error bar
+ * how statistical fluctuations in acquired data points lead to statistical fluctuations in fit parameters
+ * how fit parameters become correlated 
+ * Studentized (normalized) residuals and the meaning of $\chi^2$ 
+
+Once these concepts are explored, we discuss a few more realistic / complicated example fitting scenarios, building a basic python script for loading data, guessing fit parameters, and fitting multiple data sets.
+
+
+# Basics
+
+To begin, `import mcphysics` and then run the command `mcphysics.playground.fitting_statistics_demo()`.
 
 
 

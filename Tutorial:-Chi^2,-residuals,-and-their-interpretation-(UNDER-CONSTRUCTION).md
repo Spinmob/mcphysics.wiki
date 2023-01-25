@@ -16,9 +16,6 @@ To begin, `import mcphysics` and then run the command `mcphysics.playground.fitt
 
 
 
-
-
-
 BASICS
 * Acquire fake data and fit. Explain "Studentized" residuals. Structure?
 * Explain underlying fake data generator. 
@@ -34,7 +31,7 @@ BASICS
   * Intuition: With just a few points, the chances that they ALL lie close to the fit line is quite high. Discuss DOF as pinning the line with 2, and the rest fluctuating (but shared).
   * Quantify "common" for chi^2: show plot_and_integrate_...
 
-NEW TOPIC: Fit for Physics
+NEW TOPIC: Correlations and fitting for Physics instead of letters
 * Suppose we wish to calculate the x-intercept: x = -b/a. 
   * How do we propagate uncertainty? Do this.
   * Show correlation: Will this affect the uncertainty? How?

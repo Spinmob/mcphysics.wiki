@@ -23,6 +23,7 @@ BASICS
   * Take some time to burn image of "fluctuations = error bars" into brain.
   * This is what "perfect" looks like!
 * Do fit parameters fluctuate? Does Chi^2? What is the meaning of "+/-" for all?
+ * Will the error bar on $a$ change?
 * Watch fit parameters stream in. See histograms.
 * What is a "common" value of a? Will you ever see 1.1? How do we quantify this?
   * Same questions for chi^2

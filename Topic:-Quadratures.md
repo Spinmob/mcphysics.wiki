@@ -10,26 +10,17 @@ $Y=\frac{\sum_{n}V_{n}\sin(2\pi ft_{n})}{\sum_{n}\sin^{2}(2\pi ft_{n})}$
 
 where $V_n$ is the $n^\text{th}$ data point, $f$ is the supplied frequency, and $t_n$ is the time of the $n^\text{th}$ data point. The factor in the denominator ensures that a signal of the form 
 
-![Vg] 
+$V_n=V_0\cos(2\pi ft_n \phi_0)=V_0\cos(\phi_0)\cos(ft_n)-V_0\sin(\phi_0)\sin(ft_n)$
 
-containing an integer number of periods at ![f] will produce quadratures
+containing an integer number of periods at $f$ will produce quadratures
 
-![Xg]
+$X=V_0\cos\phi_0$
 
 and
 
-![Yg]
+$Y=-V_0\sin\phi_0$
 
 allowing you to estimate the magnitude and phase of a single frequency component.  
-
-[Y]:   http://chart.apis.google.com/chart?cht=tx&chl=
-[Vn]:  http://chart.apis.google.com/chart?cht=tx&chl=V_n
-[nth]: http://chart.apis.google.com/chart?cht=tx&chl=n^{th}
-[f]:   http://chart.apis.google.com/chart?cht=tx&chl=f
-[tn]:  http://chart.apis.google.com/chart?cht=tx&chl=t_n
-[Vg]: http://chart.apis.google.com/chart?cht=tx&chl=V_n=V_0\cos(2\pi%20ft_n%2B\phi_0)=V_0\cos(\phi_0)\cos(ft_n)-V_0\sin(\phi_0)\sin(ft_n)
-[Xg]:  http://chart.apis.google.com/chart?cht=tx&chl=X=V_0\cos\phi_0
-[Yg]:  http://chart.apis.google.com/chart?cht=tx&chl=Y=-V_0\sin\phi_0.
 
 
 ### The Graphical Interface
